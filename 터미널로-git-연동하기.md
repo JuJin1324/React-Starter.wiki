@@ -1,5 +1,3 @@
-# 터미널로 git 연동하기
-
 ```
 1. git의 파일을 넣을 디렉토리 생성
 예시) # mkdir ~/dev/workspace-react
