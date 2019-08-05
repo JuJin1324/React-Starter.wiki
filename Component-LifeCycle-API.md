@@ -1,5 +1,3 @@
-# Component LifeCycle API
-
 ![스크린샷 2019-08-03 오후 9 46 24](https://user-images.githubusercontent.com/16306672/62412537-1dc2a080-b63f-11e9-890e-893ec758d3ef.png)
 
 * constructor
